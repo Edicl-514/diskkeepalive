@@ -228,12 +228,12 @@ static void EnumDrives() {
 
 static void CreateDriveCheckboxes(HWND hwnd) {
     // 创建字体
-    g_hFont = CreateFontW(16, 0, 0, 0, FW_NORMAL, FALSE, FALSE, FALSE,
+    g_hFont = CreateFontW(22, 0, 0, 0, FW_NORMAL, FALSE, FALSE, FALSE,
                           DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS,
                           CLEARTYPE_QUALITY, DEFAULT_PITCH | FF_DONTCARE, L"微软雅黑");
 
     const int margin = 15;
-    const int h = 24;
+    const int h = 28;
     int yPos = margin;
 
     // 驱动器选择分组框
@@ -256,7 +256,7 @@ static void CreateDriveCheckboxes(HWND hwnd) {
     // 计算布局 - 使用3列布局
     const int cols = 3;
     const int checkboxWidth = 140;
-    const int checkboxHeight = 26;
+    const int checkboxHeight = 32;
     const int colSpacing = 10;
     const int rowSpacing = 8;
     
